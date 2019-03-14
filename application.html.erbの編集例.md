@@ -9,7 +9,7 @@
     <meta http-equiv="X-UA-Compatible" content="ie=edge">
     <title>Document</title>
   </head>
-  <body>
+  <body class="yu-theme-default">
     <%= render 'admin/shared/header' %>
     <article>
       <%= render 'admin/shared/sidebar' %>
